@@ -26,11 +26,13 @@ class Settings(BaseConfigSettings):
     service_name: str = "link-roaster"
 
     # ── CORS ──────────────────────────────────────────────────────────────
-    # Comma-separated list of allowed origins.
-    # Defaults to wildcard for local dev; lock this down in production.
     cors_origins: list[str] = Field(
         default=["*"],
         description="Allowed CORS origins. E.g. https://your-frontend.com",
+    )
+    cors_origin_regex: str = Field(
+        default=r"https://.*\.vercel\.app",
+        description="Regex pattern for allowed CORS origins (e.g. all Vercel preview URLs).",
     )
 
     # ── Database ──────────────────────────────────────────────────────────
