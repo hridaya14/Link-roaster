@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Link Roaster — Python dependencies
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+
+
+# ── HTTP client (scraper) ─────────────────────────────────────────────────────
+httpx==0.28.1
+
+
+# ── HTML parsing (scraper) ────────────────────────────────────────────────────
+beautifulsoup4==4.13.4
+
+
+# ── LLM client — NVIDIA NIM (OpenAI-compatible) ───────────────────────────────
+openai==1.84.0
+
+
+# ── Data validation & settings ────────────────────────────────────────────────
+pydantic==2.11.5
+pydantic-settings==2.9.1
+
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.41
+psycopg2-binary==2.9.10       # PostgreSQL driver
